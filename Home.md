@@ -15,6 +15,5 @@ def get_const_val(): return 42
 * more small classes instead of one big one
 
 ### TODO
-* generate graphs
-* file is too big: move objects to separate modules
+* generate graphs #17
 * more documentation: help/read.me/manual
