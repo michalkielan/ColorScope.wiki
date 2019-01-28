@@ -11,7 +11,7 @@ https://google.github.io/styleguide/pyguide.html
 def get_const_val(): return 42
 ```
 * two blank line after each class
-* short function/methods
+* short functions/methods
 * more small classes instead of one big one
 
 ### TODO
