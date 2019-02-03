@@ -13,7 +13,6 @@ def get_const_val(): return 42
 * two blank line after each class
 * short functions/methods
 * more small classes instead of one big one
+* 80%+ test coverage
 
 ### TODO
-* generate graphs #17
-* more documentation: help/read.me/manual
