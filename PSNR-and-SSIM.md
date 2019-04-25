@@ -10,7 +10,7 @@ $ ./colorscope.py -scp 0 psnr reference.jpg capture.jpg
 
 Multichannel examples:
 ```
-$ ./colorscope.py -cp ssim  reference.yuv nv12 1920x1080 capture.yuv nv12 1920x1080
+$ ./colorscope.py -cp ssim reference.yuv nv12 1920x1080 capture.yuv nv12 1920x1080
 $ ./colorscope.py -cp ssim reference.jpg capture.jpg
 $ ./colorscope.py -cp psnr reference.jpg capture.jpg
 ```
