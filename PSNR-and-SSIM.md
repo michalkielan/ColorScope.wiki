@@ -18,6 +18,6 @@ $ ./colorscope.py -cp psnr reference.jpg capture.jpg
 Compare of two images quality using PSNR and SSIM metric for single channel
 ```
 $ ./colorscope.py -scp metrics channel_number \
- reference_image_dir ref__pxl_format ref_video_size\
+ reference_image_dir ref__pxl_format ref_video_size \
 capture_image_dir cap_pxl_format cap_video_siz
 ```
